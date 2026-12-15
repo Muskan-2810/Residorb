@@ -1,0 +1,11 @@
+
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+datasets
+huggingface-hub
+pyarrow
+jupyter
+ipykernel

@@ -1,0 +1,2 @@
+channel,spacecraft,model,threshold_quantile,threshold,test_observations,flagged_observations,predicted_intervals,precision,recall,false_alarms,missed_events
+A-5,SMAP,Persistence + EWMA,0.999,0.0006154378,4693,52,2,0.5,1.0,1,0
