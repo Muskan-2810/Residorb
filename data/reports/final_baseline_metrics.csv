@@ -1,0 +1,2 @@
+channels_evaluated,actual_events,predicted_events,detected_events,false_alarm_events,missed_events,event_precision,event_recall,point_TP,point_FP,point_FN
+66,85,607,35,572,50,0.057660626029654036,0.4117647058823529,5457,6441,47131

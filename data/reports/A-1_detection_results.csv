@@ -1,0 +1,2 @@
+channel,spacecraft,method,threshold,actual_events,detected_events,false_alarm_events,missed_events,event_precision,event_recall,true_positives,false_positives,false_negatives,point_precision,point_recall
+A-1,SMAP,Training Median Deviation,0.01,1,1,0,0,1.0,1.0,1,0,84,1.0,0.011764705882352941

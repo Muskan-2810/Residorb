@@ -9,3 +9,5 @@ huggingface-hub
 pyarrow
 jupyter
 ipykernel
+
+streamlit
